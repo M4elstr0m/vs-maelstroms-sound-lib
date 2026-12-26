@@ -1,0 +1,25 @@
+# What this mod used of the game when it was last built, so that `vsferris check` can say what
+# an update broke. Written by `vsferris build`; commit it.
+game 1.22.7
+ClientApi::current_music_track	G|Vintagestory.API.Client.ICoreClientAPI|CurrentMusicTrack||o{Vintagestory.API.Client.IMusicTrack}	
+ClientApi::world	G|Vintagestory.API.Client.ICoreClientAPI|World||o{Vintagestory.API.Client.IClientWorldAccessor}	
+IMusicTrack::is_active	G|Vintagestory.API.Client.IMusicTrack|IsActive||z	
+IMusicTrack::name	G|Vintagestory.API.Client.IMusicTrack|Name||$	
+MusicTrack::force_active	G|Vintagestory.API.Client.MusicTrack|ForceActive||z	
+Api::chat_commands	G|Vintagestory.API.Common.ICoreAPI|ChatCommands||o{Vintagestory.API.Common.IChatCommandApi}	
+TextCommandCallingArgs::raw_args	G|Vintagestory.API.Common.TextCommandCallingArgs|RawArgs||o{Vintagestory.API.Common.CmdArgs}	
+ClientApi::show_chat_message	M|Vintagestory.API.Client.ICoreClientAPI|ShowChatMessage|$|v	
+ClientApi::play_track	M|Vintagestory.API.Client.ICoreClientAPI|StartTrack|o{Vintagestory.API.Common.AssetLocation},f,e{Vintagestory.API.Common.EnumSoundType}|o{Vintagestory.API.Client.MusicTrack}	
+MusicTrack::fade_out_with	M|Vintagestory.API.Client.MusicTrack|FadeOut|f,F{System.Action}()v|v	
+MusicTrack::stop	M|Vintagestory.API.Client.MusicTrack|Stop||v	
+CmdArgs::pop_word	M|Vintagestory.API.Common.CmdArgs|PopWord||$	
+ChatCommandApi::create_with_name	M|Vintagestory.API.Common.IChatCommandApi|Create|$|o{Vintagestory.API.Common.IChatCommand}	
+IChatCommand::handle_with	M|Vintagestory.API.Common.IChatCommand|HandleWith|F{Vintagestory.API.Common.OnCommandDelegate}(o{Vintagestory.API.Common.TextCommandCallingArgs})o{Vintagestory.API.Common.TextCommandResult}|o{Vintagestory.API.Common.IChatCommand}	
+IChatCommand::ignore_additional_args	M|Vintagestory.API.Common.IChatCommand|IgnoreAdditionalArgs||o{Vintagestory.API.Common.IChatCommand}	
+IChatCommand::with_description	M|Vintagestory.API.Common.IChatCommand|WithDescription|$|o{Vintagestory.API.Common.IChatCommand}	
+World::register_game_tick_listener	M|Vintagestory.API.Common.IWorldAccessor|RegisterGameTickListener|F{System.Action<System.Single>}(f)v,i|l	
+MusicTrack::set_force_active	P|Vintagestory.API.Client.MusicTrack|ForceActive|z|v	
+TextCommandResult::success	S|Vintagestory.API.Common.TextCommandResult|Success||o{Vintagestory.API.Common.TextCommandResult}	
+Lang::get	S|Vintagestory.API.Config.Lang|Get|$,o{System.Object[]}|$	
+ModSystem	n|Vintagestory.API.Common.ModSystem|	
+ModSystem::start_client_side	o|m|Vintagestory.API.Common.ModSystem|StartClientSide|o{Vintagestory.API.Client.ICoreClientAPI}|v	
