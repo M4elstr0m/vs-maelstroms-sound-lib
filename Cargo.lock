@@ -124,8 +124,8 @@ checksum = "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563"
 
 [[package]]
 name = "vsferris"
-version = "0.1.2"
-source = "git+https://github.com/M4elstr0m/vs-ferris?rev=5e9d06e#5e9d06e12dca2cc951a39285a15b8e94a84524b5"
+version = "0.1.4"
+source = "git+https://github.com/M4elstr0m/vs-ferris?rev=b87beb7#b87beb7e368c9dbde5f0521643bce4ebc6942518"
 dependencies = [
  "log",
  "rustc-hash",
@@ -136,8 +136,8 @@ dependencies = [
 
 [[package]]
 name = "vsferris-macros"
-version = "0.1.2"
-source = "git+https://github.com/M4elstr0m/vs-ferris?rev=5e9d06e#5e9d06e12dca2cc951a39285a15b8e94a84524b5"
+version = "0.1.4"
+source = "git+https://github.com/M4elstr0m/vs-ferris?rev=b87beb7#b87beb7e368c9dbde5f0521643bce4ebc6942518"
 dependencies = [
  "proc-macro2",
  "quote",
