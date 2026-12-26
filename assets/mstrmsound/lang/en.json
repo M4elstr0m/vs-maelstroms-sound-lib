@@ -1,12 +1,3 @@
 {
-  "item-gadget": "Gadget",
-  "used": "{0} used the gadget",
-  "experiment-description": "Music experiment",
-  "experiment-usage": "Type .msl a, b, fade, hold or stop",
-  "experiment-started": "Asked for {0}",
-  "experiment-refused": "{0} refused, a higher priority is playing",
-  "experiment-held": "ForceActive is now {0}",
-  "experiment-no-track": "Play a or b first",
-  "experiment-now-playing": "Now playing: {0}",
-  "experiment-nothing": "nothing"
+  "now-playing": "Now playing: {0}"
 }
