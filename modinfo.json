@@ -5,5 +5,7 @@
   "version": "0.1.0",
   "authors": ["M4elstr0m"],
   "description": "An item written in Rust.",
-  "dependencies": { "game": "1.22.0" }
+  "dependencies": { "game": "1.22.0" },
+  "side": "client",
+  "requiredOnServer": false
 }
