@@ -7,7 +7,7 @@ edition = "2024"
 crate-type = ["cdylib"]
 
 [dependencies]
-vsferris = { git = "https://github.com/M4elstr0m/vs-ferris", rev = "b87beb7" }
+vsferris = { git = "https://github.com/M4elstr0m/vs-ferris", rev = "d368b17" }
 
 [profile.release]
 panic = "abort"
